@@ -249,5 +249,5 @@ Shop Easy demonstrates how a multi-screen e-commerce flow—product browsing, se
 
 - **Project Name:** Shop Easy
 - **Internship:** NextENT
-- **Author:** `<YOUR_NAME>`
+- **Author:** `<Villuri anjali>`
 - **GitHub Repository:** `YOUR_GITHUB_REPOSITORY_URL`
